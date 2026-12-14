@@ -491,7 +491,7 @@ st.markdown("""
 st.markdown("""
 <div class="hero">
   <div class="hero-kicker">PROJECT KECERDASAN BUATAN · KELOMPOK 5</div>
-  <h1>Analisis Kondisi Persediaan Produk dan Rekomendasi Pemesanan menggunakan metode Forward Chaining</h1>
+  <h1>Analisis Kondisi Persediaan Produk menggunakan metode Forward Chaining</h1>
   <p>Sistem Pakar Persediaan PT. X · Kelompok 5</p>
   <span class="hero-pill">● Analisis berbasis data penjualan 6 bulan & stok terkini</span>
 </div>
